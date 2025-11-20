@@ -1,0 +1,9 @@
+#ifndef AVAILABLE_BUTTONS_H
+#define AVAILABLE_BUTTONS_H
+
+/*BUTTONS*/
+#define BUTTON_PRESSED  0
+#define BUTTON_RELEASED 1
+#define BUTTON_CLICKED  3
+
+#endif

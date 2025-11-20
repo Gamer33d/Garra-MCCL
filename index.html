@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCCL - Apresentacao</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        html, body {
+            width: 100%;
+            height: 100%;
+            
+        }
+       h1, h2{
+        width: 100%;
+        text-align: center;
+        padding: 20px;
+       }
+
+       .video-container{
+        width: 100%;
+        height: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+        gap: 20px;
+       }
+
+       .video-card {
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+        height: 500px;
+        background-color: #fff;
+       }
+
+       .video-card video{
+        width: 100%;
+        height: 80%;
+       }
+
+       .gallery {
+        display: grid;
+        width: 100%;
+        height: 100%;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr;
+        gap: 20px;
+       }
+
+       .gallery img {
+        width: 100%;
+        height: 80%;
+        padding: 20px;
+       }
+       
+    </style>
+</head>
+<body>
+    <h1>Apresentação Garra</h1>
+    
+    <h2> Videos </h1>
+    <div class="video-container">
+        <div class="video-card">
+            <video src="./pegando_obj.mp4" controls></video>
+            <span>Pegando Objeto</span>
+        </div>
+        <div class="video-card">
+            <video src="./demonstracao_final.mp4" controls></video>
+            <span>Demos. Final</span>
+        </div>
+        <div class="video-card">
+            <video src="./display.mp4" controls></video>
+            <span>Display</span>
+        </div>
+    </div>
+
+    <h2> Galeria </h2>
+    <div class="gallery">
+        <img src="estrutura_de_pasta.jpg" alt="folder_structure">
+        <img src="prototipos.jpg" alt="folder_structure">
+    </div>
+</body>
+</html>
